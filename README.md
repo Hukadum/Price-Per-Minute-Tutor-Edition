@@ -16,7 +16,7 @@
 
 ### 1. Получение данных
 По правилам учебного соревнования исходные файлы датасета не хранятся в открытом репозитории. Чтобы воспроизвести расчёты:
-1. Перейдите на страницу соревнования [Price Per Minute: Tutor Edition](https://kaggle.com) на Kaggle и скачайте архив с данными (`train.xlsx`, `test.xlsx`, `sample_submit.csv`).
+1. Перейдите на страницу соревнования [Price Per Minute: Tutor Edition](https://www.kaggle.com/competitions/price-per-minute-tutor-edition) на Kaggle и скачайте архив с данными (`train.xlsx`, `test.xlsx`, `sample_submit.csv`).
 2. **При запуске на Kaggle:** подключите датасет через **+ Add Input** (файлы автоматически появятся в `/kaggle/input/...`).
 3. **При локальном запуске:** просто положите файлы `train.xlsx`, `test.xlsx` и `sample_submit.csv` в папку `./input/` или рядом с ноутбуком — код автоматически обнаружит их без ручного изменения путей.
 
